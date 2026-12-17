@@ -1,7 +1,7 @@
 {
  "player": "ryoung",
  "character": "Ren",
- "level": 49,
+ "level": 55,
  "bosses": [
   {
    "region": "Limgrave",
@@ -68,8 +68,16 @@
    "name": "Adan, Thief of Fire (Malefactor's Evergaol)"
   },
   {
+   "region": "Liurnia of the Lakes",
+   "name": "Erdtree Avatar (Liurnia Northeast)"
+  },
+  {
    "region": "Caelid",
    "name": "Commander O'Neil (Swamp of Aeonia)"
+  },
+  {
+   "region": "Caelid",
+   "name": "Crucible Knight. Misbegotten Warrior (Redmane Castle) "
   },
   {
    "region": "Caelid",
@@ -88,6 +96,6 @@
   "Greyoll's Dragonbarrow",
   "Siofra River"
  ],
- "graces_found": 66,
- "save_modified": "2026-12-13T18:45:27"
+ "graces_found": 76,
+ "save_modified": "2026-12-16T22:40:02"
 }
