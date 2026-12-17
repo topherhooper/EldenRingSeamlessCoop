@@ -1,11 +1,15 @@
 {
  "player": "Yara",
  "character": "Yara",
- "level": 47,
+ "level": 55,
  "bosses": [
   {
    "region": "Limgrave",
    "name": "Bell Bearing Hunter (Warmaster's Shack)"
+  },
+  {
+   "region": "Limgrave",
+   "name": "Bloodhound Knight Darriwil (Forlorn Hound Evergaol)"
   },
   {
    "region": "Limgrave",
@@ -44,6 +48,18 @@
    "name": "Runebear (Earthbore Cave)"
   },
   {
+   "region": "Liurnia of the Lakes",
+   "name": "Erdtree Avatar (Liurnia Northeast)"
+  },
+  {
+   "region": "Caelid",
+   "name": "Commander O'Neil (Swamp of Aeonia)"
+  },
+  {
+   "region": "Caelid",
+   "name": "Crucible Knight. Misbegotten Warrior (Redmane Castle) "
+  },
+  {
    "region": "Caelid",
    "name": "Magma Wyrm (Gael Tunnel)"
   },
@@ -63,6 +79,6 @@
   "Swamp of Aeonia",
   "Siofra River"
  ],
- "graces_found": 47,
- "save_modified": "2026-11-21T20:13:50"
+ "graces_found": 66,
+ "save_modified": "2026-12-17T01:43:50"
 }
