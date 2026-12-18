@@ -1,7 +1,7 @@
 {
  "player": "Yara",
  "character": "Yara",
- "level": 55,
+ "level": 56,
  "bosses": [
   {
    "region": "Limgrave",
@@ -96,5 +96,5 @@
   "Siofra River"
  ],
  "graces_found": 78,
- "save_modified": "2026-12-17T21:23:20"
+ "save_modified": "2026-12-17T21:42:02"
 }
