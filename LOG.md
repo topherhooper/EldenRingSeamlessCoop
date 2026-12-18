@@ -4,6 +4,8 @@ Every sync by every player, newest first. Times are each player's local time. Ge
 
 ## Thursday, Dec 17, 2026
 
+- **9:42 PM · Yara**: Level 55 → 56.
+- **9:23 PM · Yara**: Beat Black Knife Assassin (Deathtouched Catacombs), Grave Warden Duelist (Murkwater Catacombs), Patches (Murkwater Cave) and Erdtree Avatar.
 - **1:43 AM · Yara**: Beat Bloodhound Knight Darriwil (Forlorn Hound Evergaol), Erdtree Avatar (Liurnia Northeast), Commander O'Neil (Swamp of Aeonia) and Crucible Knight. Misbegotten Warrior (Redmane Castle) . Level 47 → 55.
 
 ## Wednesday, Dec 16, 2026
