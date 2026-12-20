@@ -1,7 +1,7 @@
 {
  "player": "ryoung",
  "character": "Ren",
- "level": 55,
+ "level": 58,
  "bosses": [
   {
    "region": "Limgrave",
@@ -22,6 +22,10 @@
   {
    "region": "Limgrave",
    "name": "Godrick the Grafted"
+  },
+  {
+   "region": "Limgrave",
+   "name": "Grafted Scion (Chapel of Anticipation)"
   },
   {
    "region": "Limgrave",
@@ -69,7 +73,27 @@
   },
   {
    "region": "Liurnia of the Lakes",
+   "name": "Bols, Carian Knight (Cuckoo's Evergaol)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Cemetery Shade (Black Knife Catacombs)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
    "name": "Erdtree Avatar (Liurnia Northeast)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Erdtree Avatar (Liurnia Southwest)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Glintstone Dragon Smarag (Liurnia)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Omenkiller (Village of the Albinaurics)"
   },
   {
    "region": "Caelid",
@@ -91,11 +115,13 @@
   "Weeping Peninsula",
   "Stormveil Castle",
   "Liurnia of the Lakes",
+  "Bellum Highway",
+  "Ruin-Strewn Precipice",
   "Caelid",
   "Swamp of Aeonia",
   "Greyoll's Dragonbarrow",
   "Siofra River"
  ],
- "graces_found": 76,
- "save_modified": "2026-12-16T22:40:02"
+ "graces_found": 93,
+ "save_modified": "2026-12-19T20:18:17"
 }
