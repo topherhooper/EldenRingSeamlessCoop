@@ -1,8 +1,12 @@
 {
  "player": "ryoung",
  "character": "Ren",
- "level": 64,
+ "level": 65,
  "bosses": [
+  {
+   "region": "Limgrave",
+   "name": "Alabaster Lord (Evergaol)"
+  },
   {
    "region": "Limgrave",
    "name": "Black Knife Assassin (Deathtouched Catacombs)"
@@ -101,6 +105,10 @@
   },
   {
    "region": "Liurnia of the Lakes",
+   "name": "Onyx Lord (Royal Grave Evergaol)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
    "name": "Royal Knight Loretta (Caria Manor)"
   },
   {
@@ -110,6 +118,10 @@
   {
    "region": "Academya of Raya Lucaria",
    "name": "Red Wolf of Radagon (Raya Lucaria)"
+  },
+  {
+   "region": "Ruin-Strewn Precipice",
+   "name": "Magma Wyrm Makar (Ruin-Strewn Precipice)"
   },
   {
    "region": "Caelid",
@@ -134,11 +146,12 @@
   "Bellum Highway",
   "Ruin-Strewn Precipice",
   "Academy of Raya Lucaria",
+  "Altus Plateau",
   "Caelid",
   "Swamp of Aeonia",
   "Greyoll's Dragonbarrow",
   "Siofra River"
  ],
- "graces_found": 106,
- "save_modified": "2026-12-20T16:38:46"
+ "graces_found": 111,
+ "save_modified": "2026-12-20T23:24:26"
 }

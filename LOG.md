@@ -4,6 +4,7 @@ Every sync by every player, newest first. Times are each player's local time. Ge
 
 ## Sunday, Dec 20, 2026
 
+- **11:24 PM · ryoung**: Beat Alabaster Lord (Evergaol), Onyx Lord (Royal Grave Evergaol) and Magma Wyrm Makar (Ruin-Strewn Precipice). Reached Altus Plateau. Level 64 → 65.
 - **4:38 PM · ryoung**: Beat Glintstone Dragon Adula (Moonlight Altar), Royal Knight Loretta (Caria Manor), Rennala, Queen of the Full Moon and Red Wolf of Radagon (Raya Lucaria). Reached Academy of Raya Lucaria. Level 58 → 64.
 
 ## Saturday, Dec 19, 2026
