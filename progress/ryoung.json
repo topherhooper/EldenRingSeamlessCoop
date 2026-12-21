@@ -1,7 +1,7 @@
 {
  "player": "ryoung",
  "character": "Ren",
- "level": 58,
+ "level": 64,
  "bosses": [
   {
    "region": "Limgrave",
@@ -89,11 +89,27 @@
   },
   {
    "region": "Liurnia of the Lakes",
+   "name": "Glintstone Dragon Adula (Moonlight Altar)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
    "name": "Glintstone Dragon Smarag (Liurnia)"
   },
   {
    "region": "Liurnia of the Lakes",
    "name": "Omenkiller (Village of the Albinaurics)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Royal Knight Loretta (Caria Manor)"
+  },
+  {
+   "region": "Academya of Raya Lucaria",
+   "name": "Rennala, Queen of the Full Moon"
+  },
+  {
+   "region": "Academya of Raya Lucaria",
+   "name": "Red Wolf of Radagon (Raya Lucaria)"
   },
   {
    "region": "Caelid",
@@ -117,11 +133,12 @@
   "Liurnia of the Lakes",
   "Bellum Highway",
   "Ruin-Strewn Precipice",
+  "Academy of Raya Lucaria",
   "Caelid",
   "Swamp of Aeonia",
   "Greyoll's Dragonbarrow",
   "Siofra River"
  ],
- "graces_found": 93,
- "save_modified": "2026-12-19T20:18:17"
+ "graces_found": 106,
+ "save_modified": "2026-12-20T16:38:46"
 }
