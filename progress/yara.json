@@ -1,8 +1,12 @@
 {
  "player": "Yara",
  "character": "Yara",
- "level": 56,
+ "level": 72,
  "bosses": [
+  {
+   "region": "Limgrave",
+   "name": "Alabaster Lord (Evergaol)"
+  },
   {
    "region": "Limgrave",
    "name": "Bell Bearing Hunter (Warmaster's Shack)"
@@ -65,7 +69,31 @@
   },
   {
    "region": "Liurnia of the Lakes",
+   "name": "Crystalian (Raya Lucaria Crystal Tunnel)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
    "name": "Erdtree Avatar (Liurnia Northeast)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Glintstone Dragon Adula (Moonlight Altar)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Onyx Lord (Royal Grave Evergaol)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
+   "name": "Royal Knight Loretta (Caria Manor)"
+  },
+  {
+   "region": "Academya of Raya Lucaria",
+   "name": "Rennala, Queen of the Full Moon"
+  },
+  {
+   "region": "Ruin-Strewn Precipice",
+   "name": "Magma Wyrm Makar (Ruin-Strewn Precipice)"
   },
   {
    "region": "Caelid",
@@ -80,8 +108,24 @@
    "name": "Magma Wyrm (Gael Tunnel)"
   },
   {
+   "region": "Altus Plateau",
+   "name": "Godefroy the Grafted (Golden Lineage Evergaol)"
+  },
+  {
+   "region": "Altus Plateau",
+   "name": "Tree Sentinels (Altus Plateau)"
+  },
+  {
    "region": "Capital Outskirts",
    "name": "Deathbird (Warmaster's Shack)"
+  },
+  {
+   "region": "Siofra River",
+   "name": "Ancestor Spirit (Siofra River Bank)"
+  },
+  {
+   "region": "Siofra River",
+   "name": "Dragonkin Soldier (Siofra River Bank)"
   }
  ],
  "regions": [
@@ -91,10 +135,14 @@
   "Weeping Peninsula",
   "Stormveil Castle",
   "Liurnia of the Lakes",
+  "Ruin-Strewn Precipice",
+  "Academy of Raya Lucaria",
+  "Altus Plateau",
+  "Capital Outskirts",
   "Caelid",
   "Swamp of Aeonia",
   "Siofra River"
  ],
- "graces_found": 78,
- "save_modified": "2026-12-17T21:42:02"
+ "graces_found": 94,
+ "save_modified": "2026-12-24T23:58:18"
 }
