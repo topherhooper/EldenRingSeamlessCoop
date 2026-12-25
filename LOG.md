@@ -4,6 +4,7 @@ Every sync by every player, newest first. Times are each player's local time. Ge
 
 ## Thursday, Dec 24, 2026
 
+- **10:59 PM · ryoung**: Beat Crystalian (Raya Lucaria Crystal Tunnel), Godefroy the Grafted (Golden Lineage Evergaol) and Tree Sentinels (Altus Plateau). Reached Capital Outskirts. Level 68 → 71.
 - **6:25 PM · ryoung**: Beat Bloodhound Knight (Lakeside Crystal Cave), Ancestor Spirit (Siofra River Bank) and Dragonkin Soldier (Siofra River Bank). Level 65 → 68.
 
 ## Sunday, Dec 20, 2026

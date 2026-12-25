@@ -1,7 +1,7 @@
 {
  "player": "ryoung",
  "character": "Ren",
- "level": 68,
+ "level": 71,
  "bosses": [
   {
    "region": "Limgrave",
@@ -89,6 +89,10 @@
   },
   {
    "region": "Liurnia of the Lakes",
+   "name": "Crystalian (Raya Lucaria Crystal Tunnel)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
    "name": "Erdtree Avatar (Liurnia Northeast)"
   },
   {
@@ -140,6 +144,14 @@
    "name": "Magma Wyrm (Gael Tunnel)"
   },
   {
+   "region": "Altus Plateau",
+   "name": "Godefroy the Grafted (Golden Lineage Evergaol)"
+  },
+  {
+   "region": "Altus Plateau",
+   "name": "Tree Sentinels (Altus Plateau)"
+  },
+  {
    "region": "Siofra River",
    "name": "Ancestor Spirit (Siofra River Bank)"
   },
@@ -159,11 +171,12 @@
   "Ruin-Strewn Precipice",
   "Academy of Raya Lucaria",
   "Altus Plateau",
+  "Capital Outskirts",
   "Caelid",
   "Swamp of Aeonia",
   "Greyoll's Dragonbarrow",
   "Siofra River"
  ],
- "graces_found": 116,
- "save_modified": "2026-12-24T18:25:30"
+ "graces_found": 119,
+ "save_modified": "2026-12-24T22:59:20"
 }
