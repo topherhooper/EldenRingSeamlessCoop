@@ -1,7 +1,7 @@
 {
  "player": "ryoung",
  "character": "Ren",
- "level": 65,
+ "level": 68,
  "bosses": [
   {
    "region": "Limgrave",
@@ -77,6 +77,10 @@
   },
   {
    "region": "Liurnia of the Lakes",
+   "name": "Bloodhound Knight (Lakeside Crystal Cave)"
+  },
+  {
+   "region": "Liurnia of the Lakes",
    "name": "Bols, Carian Knight (Cuckoo's Evergaol)"
   },
   {
@@ -134,6 +138,14 @@
   {
    "region": "Caelid",
    "name": "Magma Wyrm (Gael Tunnel)"
+  },
+  {
+   "region": "Siofra River",
+   "name": "Ancestor Spirit (Siofra River Bank)"
+  },
+  {
+   "region": "Siofra River",
+   "name": "Dragonkin Soldier (Siofra River Bank)"
   }
  ],
  "regions": [
@@ -152,6 +164,6 @@
   "Greyoll's Dragonbarrow",
   "Siofra River"
  ],
- "graces_found": 111,
- "save_modified": "2026-12-20T23:24:26"
+ "graces_found": 116,
+ "save_modified": "2026-12-24T18:25:30"
 }
