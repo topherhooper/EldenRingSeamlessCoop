@@ -4,6 +4,7 @@ Every sync by every player, newest first. Times are each player's local time. Ge
 
 ## Friday, Dec 25, 2026
 
+- **10:24 PM · Yara**: Beat Elder Dragon Greyoll, Black Blade Kindred (Bestial Sanctum), Mimic Tear (Nokron, Eternal City), Regal Ancestor Spirit (Ancestral Woods), Valiant Gargoyles (Siofra Aqueduct), Crucible Knight Siluria and Fia's Champions. Reached Greyoll's Dragonbarrow, Nokron, Eternal City and Deeproot Depths. Level 72 → 86.
 - **10:21 PM · ryoung**: Beat Elder Dragon Greyoll, Black Blade Kindred (Bestial Sanctum), Mimic Tear (Nokron, Eternal City), Regal Ancestor Spirit (Ancestral Woods), Valiant Gargoyles (Siofra Aqueduct), Crucible Knight Siluria and Fia's Champions. Reached Nokron, Eternal City and Deeproot Depths. Level 71 → 87.
 
 ## Thursday, Dec 24, 2026

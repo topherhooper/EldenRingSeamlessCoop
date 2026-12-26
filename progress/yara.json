@@ -1,7 +1,7 @@
 {
  "player": "Yara",
  "character": "Yara",
- "level": 72,
+ "level": 86,
  "bosses": [
   {
    "region": "Limgrave",
@@ -105,7 +105,15 @@
   },
   {
    "region": "Caelid",
+   "name": "Elder Dragon Greyoll"
+  },
+  {
+   "region": "Caelid",
    "name": "Magma Wyrm (Gael Tunnel)"
+  },
+  {
+   "region": "Dragonbarrow",
+   "name": "Black Blade Kindred (Bestial Sanctum)"
   },
   {
    "region": "Altus Plateau",
@@ -126,6 +134,26 @@
   {
    "region": "Siofra River",
    "name": "Dragonkin Soldier (Siofra River Bank)"
+  },
+  {
+   "region": "Nokron Eternal City",
+   "name": "Mimic Tear (Nokron, Eternal City)"
+  },
+  {
+   "region": "Nokron Eternal City",
+   "name": "Regal Ancestor Spirit (Ancestral Woods)"
+  },
+  {
+   "region": "Nokron Eternal City",
+   "name": "Valiant Gargoyles (Siofra Aqueduct)"
+  },
+  {
+   "region": "Deeproot Depths",
+   "name": "Crucible Knight Siluria"
+  },
+  {
+   "region": "Deeproot Depths",
+   "name": "Fia's Champions"
   }
  ],
  "regions": [
@@ -141,8 +169,11 @@
   "Capital Outskirts",
   "Caelid",
   "Swamp of Aeonia",
-  "Siofra River"
+  "Greyoll's Dragonbarrow",
+  "Nokron, Eternal City",
+  "Siofra River",
+  "Deeproot Depths"
  ],
- "graces_found": 94,
- "save_modified": "2026-12-24T23:58:18"
+ "graces_found": 109,
+ "save_modified": "2026-12-25T22:24:55"
 }
