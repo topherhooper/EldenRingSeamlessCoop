@@ -4,10 +4,12 @@ Every sync by every player, newest first. Times are each player's local time. Ge
 
 ## Friday, Dec 25, 2026
 
+- **10:24 PM · Yara**: Beat Elder Dragon Greyoll, Black Blade Kindred (Bestial Sanctum), Mimic Tear (Nokron, Eternal City), Regal Ancestor Spirit (Ancestral Woods), Valiant Gargoyles (Siofra Aqueduct), Crucible Knight Siluria and Fia's Champions. Reached Greyoll's Dragonbarrow, Nokron, Eternal City and Deeproot Depths. Level 72 → 86.
 - **10:21 PM · ryoung**: Beat Elder Dragon Greyoll, Black Blade Kindred (Bestial Sanctum), Mimic Tear (Nokron, Eternal City), Regal Ancestor Spirit (Ancestral Woods), Valiant Gargoyles (Siofra Aqueduct), Crucible Knight Siluria and Fia's Champions. Reached Nokron, Eternal City and Deeproot Depths. Level 71 → 87.
 
 ## Thursday, Dec 24, 2026
 
+- **11:58 PM · Yara**: Beat Alabaster Lord (Evergaol), Crystalian (Raya Lucaria Crystal Tunnel), Glintstone Dragon Adula (Moonlight Altar), Onyx Lord (Royal Grave Evergaol), Royal Knight Loretta (Caria Manor), Rennala, Queen of the Full Moon, Magma Wyrm Makar (Ruin-Strewn Precipice), Godefroy the Grafted (Golden Lineage Evergaol), Tree Sentinels (Altus Plateau), Ancestor Spirit (Siofra River Bank) and Dragonkin Soldier (Siofra River Bank). Reached Ruin-Strewn Precipice, Academy of Raya Lucaria, Altus Plateau and Capital Outskirts. Level 56 → 72.
 - **10:59 PM · ryoung**: Beat Crystalian (Raya Lucaria Crystal Tunnel), Godefroy the Grafted (Golden Lineage Evergaol) and Tree Sentinels (Altus Plateau). Reached Capital Outskirts. Level 68 → 71.
 - **6:25 PM · ryoung**: Beat Bloodhound Knight (Lakeside Crystal Cave), Ancestor Spirit (Siofra River Bank) and Dragonkin Soldier (Siofra River Bank). Level 65 → 68.
 
