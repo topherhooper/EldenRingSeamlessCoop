@@ -1,7 +1,7 @@
 {
  "player": "Yara",
  "character": "Yara",
- "level": 86,
+ "level": 98,
  "bosses": [
   {
    "region": "Limgrave",
@@ -112,12 +112,36 @@
    "name": "Magma Wyrm (Gael Tunnel)"
   },
   {
+   "region": "Caelid",
+   "name": "Putrid Avatar (Caelid)"
+  },
+  {
+   "region": "Dragonbarrow",
+   "name": "Battlemage Hugues (Sellia Evergaol)"
+  },
+  {
    "region": "Dragonbarrow",
    "name": "Black Blade Kindred (Bestial Sanctum)"
   },
   {
+   "region": "Dragonbarrow",
+   "name": "Flying Dragon Greyll (Greyoll's Dragonbarrow)"
+  },
+  {
+   "region": "Dragonbarrow",
+   "name": "Godskin Apostle (Divine Tower of Caelid)"
+  },
+  {
    "region": "Altus Plateau",
    "name": "Godefroy the Grafted (Golden Lineage Evergaol)"
+  },
+  {
+   "region": "Altus Plateau",
+   "name": "Sanguine Noble (Writheblood Ruins)"
+  },
+  {
+   "region": "Altus Plateau",
+   "name": "Stonedigger Troll (Old Altus Tunnel)"
   },
   {
    "region": "Altus Plateau",
@@ -126,6 +150,22 @@
   {
    "region": "Capital Outskirts",
    "name": "Deathbird (Warmaster's Shack)"
+  },
+  {
+   "region": "Mt. Gelmir",
+   "name": "Demi-Human Queen Maggie (Hermit Village)"
+  },
+  {
+   "region": "Mt. Gelmir",
+   "name": "Full-Grown Fallingstar Beast (Ninth Mt. Gelmir Campsite)"
+  },
+  {
+   "region": "Mt. Gelmir",
+   "name": "Kindred of Rot (Seethewater Cave)"
+  },
+  {
+   "region": "Mt. Gelmir",
+   "name": "Magma Wyrm (Mt. Gelmir)"
   },
   {
    "region": "Siofra River",
@@ -166,6 +206,7 @@
   "Ruin-Strewn Precipice",
   "Academy of Raya Lucaria",
   "Altus Plateau",
+  "Mt. Gelmir",
   "Capital Outskirts",
   "Caelid",
   "Swamp of Aeonia",
@@ -174,6 +215,6 @@
   "Siofra River",
   "Deeproot Depths"
  ],
- "graces_found": 109,
- "save_modified": "2026-12-25T22:24:55"
+ "graces_found": 129,
+ "save_modified": "2026-12-27T23:23:00"
 }
