@@ -4,6 +4,7 @@ Every sync by every player, newest first. Times are each player's local time. Ge
 
 ## Wednesday, Dec 30, 2026
 
+- **10:14 PM · ryoung**: Beat Demi-Human Queen Margot (Volano Cave) and Ulcerated Tree Spirit (Mt. Gelmir). Reached Volcano Manor. Level 97 → 99.
 - **10:12 PM · Yara**: Beat Demi-Human Queen Margot (Volano Cave) and Ulcerated Tree Spirit (Mt. Gelmir). Reached Volcano Manor. Level 98 → 99.
 
 ## Sunday, Dec 27, 2026
