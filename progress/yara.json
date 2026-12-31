@@ -1,7 +1,7 @@
 {
  "player": "Yara",
  "character": "Yara",
- "level": 98,
+ "level": 99,
  "bosses": [
   {
    "region": "Limgrave",
@@ -157,6 +157,10 @@
   },
   {
    "region": "Mt. Gelmir",
+   "name": "Demi-Human Queen Margot (Volano Cave)"
+  },
+  {
+   "region": "Mt. Gelmir",
    "name": "Full-Grown Fallingstar Beast (Ninth Mt. Gelmir Campsite)"
   },
   {
@@ -166,6 +170,10 @@
   {
    "region": "Mt. Gelmir",
    "name": "Magma Wyrm (Mt. Gelmir)"
+  },
+  {
+   "region": "Mt. Gelmir",
+   "name": "Ulcerated Tree Spirit (Mt. Gelmir)"
   },
   {
    "region": "Siofra River",
@@ -208,6 +216,7 @@
   "Altus Plateau",
   "Mt. Gelmir",
   "Capital Outskirts",
+  "Volcano Manor",
   "Caelid",
   "Swamp of Aeonia",
   "Greyoll's Dragonbarrow",
@@ -215,6 +224,6 @@
   "Siofra River",
   "Deeproot Depths"
  ],
- "graces_found": 129,
- "save_modified": "2026-12-27T23:23:00"
+ "graces_found": 135,
+ "save_modified": "2026-12-30T22:12:26"
 }
