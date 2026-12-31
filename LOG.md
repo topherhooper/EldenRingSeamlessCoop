@@ -5,6 +5,7 @@ Every sync by every player, newest first. Times are each player's local time. Ge
 ## Sunday, Dec 27, 2026
 
 - **11:23 PM · Yara**: Beat Putrid Avatar (Caelid), Battlemage Hugues (Sellia Evergaol), Flying Dragon Greyll (Greyoll's Dragonbarrow), Godskin Apostle (Divine Tower of Caelid), Sanguine Noble (Writheblood Ruins), Stonedigger Troll (Old Altus Tunnel), Demi-Human Queen Maggie (Hermit Village), Full-Grown Fallingstar Beast (Ninth Mt. Gelmir Campsite), Kindred of Rot (Seethewater Cave) and Magma Wyrm (Mt. Gelmir). Reached Mt. Gelmir. Level 86 → 98.
+- **10:37 PM · ryoung**: Beat Putrid Avatar (Caelid), Battlemage Hugues (Sellia Evergaol), Flying Dragon Greyll (Greyoll's Dragonbarrow), Godskin Apostle (Divine Tower of Caelid), Sanguine Noble (Writheblood Ruins), Stonedigger Troll (Old Altus Tunnel), Demi-Human Queen Maggie (Hermit Village), Full-Grown Fallingstar Beast (Ninth Mt. Gelmir Campsite), Kindred of Rot (Seethewater Cave) and Magma Wyrm (Mt. Gelmir). Reached Mt. Gelmir. Level 87 → 97.
 
 ## Friday, Dec 25, 2026
 
